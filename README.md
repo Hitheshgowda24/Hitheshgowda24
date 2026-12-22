@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Hithesh Gowda N
 
-<!--
-**Hitheshgowda24/Hitheshgowda24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Graduate | MSc Data Science Student
 
-Here are some ideas to get you started:
+I build data-driven projects that solve real-world problems, combining Data Science with IoT systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Pursuing MSc in Data Science
+- Interested in Data Analytics, Machine Learning, and AI
+- Currently building RoadSense, a smart road monitoring project
+- Based in Mysuru, India
+
+## Skills
+**Languages:** Python, SQL  
+**Data Science:** Pandas, NumPy, Data Visualization, Machine Learning  
+**Development:** Django, SQLite, Git, GitHub  
+**IoT:** Raspberry Pi Pico W, MPU6050, Ultrasonic Sensor, Telemetry
+
+## Featured Project
+### RoadSense - Smart Road Monitoring System
+An IoT + Data Analytics project that detects potholes, vibration, and road danger status using sensors. Telemetry data is sent from Pico W to a Django dashboard for live monitoring.
+
+## Currently Learning
+- Advanced Machine Learning
+- Data Engineering
+- Cloud and Deployment
+
+## Connect With Me
+- GitHub: @Hitheshgowda24
